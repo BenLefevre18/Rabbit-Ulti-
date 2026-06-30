@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rabbit Ulti — Tournament logistics, finally invisible</title>
+<meta name="description" content="Rabbit Ulti is the all-in-one tournament management platform for ultimate frisbee — scheduling, live scores, standings, and updates in one place.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#top" class="wordmark" aria-label="Rabbit Ulti home">
+      <span class="wordmark-rabbit">Rabbit</span> <span class="wordmark-ulti">Ulti</span>
+    </a>
+
+    <div class="nav-panel" id="navPanel">
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#audiences">Who it's for</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#early-access" class="btn btn-primary btn-sm">Get early access</a>
+      </div>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">For tournament directors &amp; teams</span>
+        <h1>Tournament logistics,<br>finally invisible.</h1>
+        <p class="hero-sub">
+          Rabbit Ulti replaces the spreadsheets, texts, and group chats tournament
+          directors juggle on game day — with one tool that keeps schedules, scores,
+          and updates in sync for every team on the field.
+        </p>
+        <div class="hero-actions">
+          <a href="#early-access" class="btn btn-primary">Get early access</a>
+          <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="mock-card" aria-hidden="true">
+          <div class="mock-card-head">
+            <div>
+              <p class="mock-pool">Pool A — Round 3</p>
+            </div>
+            <span class="pill">on schedule</span>
+          </div>
+
+          <div class="mock-row">
+            <span class="mock-teams">Windrunners vs. Sky High</span>
+            <span class="mock-meta">Field 3 · 2:30pm</span>
+          </div>
+          <div class="mock-row">
+            <span class="mock-teams">Vortex vs. Salt Flats</span>
+            <span class="mock-meta mock-final">final · 13–9</span>
+          </div>
+          <div class="mock-row">
+            <span class="mock-teams">Night Owls vs. River City</span>
+            <span class="mock-meta">Field 1 · 3:10pm</span>
+          </div>
+
+          <a href="#" class="mock-button" tabindex="-1">View full bracket</a>
+        </div>
+
+        <div class="mock-toast" aria-hidden="true">
+          <span class="mock-toast-dot"></span>
+          Field 2 moved to Field 5 — all teams notified
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem">
+    <div class="container">
+      <h2>You're running a tournament with tools built for neither</h2>
+      <div class="problem-grid">
+        <div class="problem-col problem-before">
+          <h3>Today</h3>
+          <ul>
+            <li>Schedules live in a spreadsheet someone has to keep re-sharing</li>
+            <li>Score and field changes get relayed through captains, by text</li>
+            <li>Teams miss calls or show up late from broken-telephone updates</li>
+            <li>You spend the tournament on logistics, not the tournament</li>
+          </ul>
+        </div>
+        <div class="problem-col problem-after">
+          <h3>With Rabbit Ulti</h3>
+          <ul>
+            <li>One live schedule everyone sees — no re-sharing, no version drift</li>
+            <li>Score, field, and time changes push straight to every team</li>
+            <li>Standings and "what's next" update automatically, in real time</li>
+            <li>You run the tournament. Rabbit Ulti runs the logistics.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <span class="eyebrow eyebrow-center">What's built in</span>
+      <h2 class="section-title">Everything game day actually needs</h2>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18"/></svg>
+          </div>
+          <h3>Scheduling</h3>
+          <p>Assign games to times and fields, catch conflicts before they happen, and adjust the whole bracket in a few clicks.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 4 1.5 5.5 2 6.5H4c.5-1 2-2.5 2-6.5Z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
+          </div>
+          <h3>Live notifications</h3>
+          <p>Scores, field changes, and time shifts push to every team the moment they happen — no relay through coaches.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4a3 3 0 0 0 3 5M17 6h3a3 3 0 0 1-3 5"/></svg>
+          </div>
+          <h3>Standings &amp; bracket view</h3>
+          <p>Always know who's playing whom and what's next, for every pool and every team, updated as results come in.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10M9 21V4M15 21v-7M21 21V7"/></svg>
+          </div>
+          <h3>Stat tracking</h3>
+          <p>Capture basic team and game stats as you play, without a separate spreadsheet to keep updated on the sideline.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          </div>
+          <h3>Interactive field map</h3>
+          <p>Teams find their field without wandering — tap a game and get routed straight to it.</p>
+        </article>
+
+        <article class="feature-card feature-card-muted">
+          <div class="feature-icon feature-icon-muted">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
+          </div>
+          <h3>Built to grow with you</h3>
+          <p>One platform today for scheduling and live updates — with player profiles and stats on the roadmap.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <span class="eyebrow eyebrow-center">How it works</span>
+      <h2 class="section-title">Set up once. Stays in sync all day.</h2>
+
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>Set up your tournament</h3>
+          <p>Add teams, pools, fields, and time windows. Build the schedule or let Rabbit Ulti lay it out for you.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>Teams join in</h3>
+          <p>Captains and players join their tournament and get their schedule, field map, and standings automatically.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>Updates go out live</h3>
+          <p>Post a score or move a field, and everyone affected is notified instantly — no texts, no relay.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIENCES -->
+  <section class="audiences" id="audiences">
+    <div class="container">
+      <span class="eyebrow eyebrow-center">Who it's for</span>
+      <h2 class="section-title">Built for both sides of the field</h2>
+
+      <div class="audience-grid">
+        <div class="audience-card">
+          <h3>Tournament directors</h3>
+          <p>Run the whole event from one place.</p>
+          <ul class="check-list">
+            <li>Build and adjust schedules across every field</li>
+            <li>Push score and time changes to all teams at once</li>
+            <li>See standings and bracket progress live, no manual updates</li>
+          </ul>
+        </div>
+        <div class="audience-card">
+          <h3>Teams, captains &amp; players</h3>
+          <p>Know what's happening without chasing anyone.</p>
+          <ul class="check-list">
+            <li>Get your next game time and field automatically</li>
+            <li>Be notified the moment something changes</li>
+            <li>Check live standings and what's coming up next</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="early-access">
+    <div class="container final-cta-inner">
+      <h2>Ready to ditch the spreadsheet?</h2>
+      <p>Rabbit Ulti is in early development. Get on the list and be first to run your tournament on it.</p>
+      <form class="signup-form" id="signupForm">
+        <label for="email" class="sr-only">Email address</label>
+        <input type="email" id="email" name="email" placeholder="you@yourclub.com" required>
+        <button type="submit" class="btn btn-primary">Request early access</button>
+      </form>
+      <p class="form-note" id="formNote" role="status"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <a href="#top" class="wordmark wordmark-footer">
+      <span class="wordmark-rabbit">Rabbit</span> <span class="wordmark-ulti">Ulti</span>
+    </a>
+    <p class="footer-tagline">Logistics should be invisible. The tournament shouldn't be.</p>
+    <p class="footer-copy">© 2026 Rabbit Ulti. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
